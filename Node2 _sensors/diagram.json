@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "author": "Smart Parking Node 2",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-esp32-devkit-v1", "id": "esp", "top": 0, "left": 0, "attrs": {} },
+    { "type": "wokwi-breadboard", "id": "bb1", "top": 198.6, "left": -122, "attrs": {} },
+    { "type": "wokwi-slide-switch", "id": "sw1", "top": 254, "left": -54.5, "attrs": {} },
+    { "type": "wokwi-slide-switch", "id": "sw2", "top": 254, "left": 41.5, "attrs": {} },
+    { "type": "wokwi-slide-switch", "id": "sw3", "top": 254, "left": 137.5, "attrs": {} },
+    { "type": "wokwi-slide-switch", "id": "sw4", "top": 321.2, "left": -54.5, "attrs": {} },
+    { "type": "wokwi-slide-switch", "id": "sw5", "top": 321.2, "left": 41.5, "attrs": {} },
+    { "type": "wokwi-slide-switch", "id": "sw6", "top": 321.2, "left": 137.5, "attrs": {} }
+  ],
+  "connections": [
+    [ "esp:TX0", "$serialMonitor:RX", "", [] ],
+    [ "esp:RX0", "$serialMonitor:TX", "", [] ],
+    [ "esp:GND.1", "bb1:GND.1", "black", [ "v0" ] ],
+    [ "esp:GND.2", "bb1:tn.5", "black", [ "h0" ] ],
+    [ "sw1:1", "bb1:tn.2", "green", [ "h-19.2", "v-65.7" ] ],
+    [ "sw2:1", "bb1:tn.11", "green", [ "h-19.2", "v-65.7" ] ],
+    [ "sw3:1", "bb1:tn.20", "green", [ "h-19.2", "v-65.7" ] ],
+    [ "sw4:1", "bb1:bn.4", "green", [ "v0" ] ],
+    [ "sw5:1", "bb1:bn.12", "green", [ "v0" ] ],
+    [ "sw1:2", "esp:D12", "red", [ "v9.6", "h-47.9", "v-167.2" ] ],
+    [ "sw2:2", "esp:D14", "orange", [ "v19.2", "h-182.3", "v-187.2" ] ],
+    [ "sw3:2", "esp:D27", "gold", [ "v9.6", "h-38.3", "v-307.2", "h-124.8", "v120.4" ] ],
+    [ "bb1:tn.50", "bb1:bn.50", "black", [ "v0" ] ],
+    [ "sw4:2", "esp:D25", "blue", [ "v67.2", "h-115.1", "v-331.1" ] ],
+    [ "sw5:2", "esp:D26", "violet", [ "v57.6", "h-201.5", "v-311.8" ] ],
+    [ "esp:D32", "sw6:2", "purple", [ "h-177.8", "v359.8", "h326.4", "v-76.8" ] ],
+    [ "sw6:1", "bb1:bn.20", "green", [ "v0" ] ]
+  ],
+  "dependencies": {}
+}
