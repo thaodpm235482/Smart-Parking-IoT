@@ -14,7 +14,7 @@ Hệ thống mô phỏng bãi đỗ xe thông minh bao gồm 3 Node hoạt độ
 * **Mô phỏng Node 1 (Gate):** [Nhấn vào đây để xem trên Wokwi](https://wokwi.com/projects/479829069849204737 )
 * **Mô phỏng Node 2 (Sensors):** [Nhấn vào đây để xem trên Wokwi](https://wokwi.com/projects/479829087316388865)
 * **Mô phỏng Node 3 (Display):** [Nhấn vào đây để xem trên Wokwi](https://wokwi.com/projects/479829111901312001)
-* **Video Demo hoạt động (YouTube):** [Xem video tại đây](https://youtu.be/NYFmXNT1Ros)
+* **Video Demo hoạt động (YouTube):** [Xem video tại đây](https://youtu.be/5PdFwH6uRf8)
 
 ## 3. Hướng dẫn chạy mô phỏng trên Wokwi
 Để hệ thống hoạt động đồng bộ và không bị lỗi kết nối mạng, vui lòng thực hiện theo đúng thứ tự sau:
